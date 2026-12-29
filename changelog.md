@@ -1,5 +1,23 @@
 # Changelog / 更新日志
 
+## 3.2.0 — 2026-12-30
+
+本版同步 PaperPhoneLite 共享前端 3.2.0（`9779241`）。请将服务端和群成员的客户端一起升级到 3.2.0。
+
+- 群聊图片、视频、语音和文档在上传前加密，每件最多 64 MiB。此项保护仅适用于新版发送的群附件，私聊附件、头像和旧文件除外。
+- 群发送密钥改为发消息时按需发布。重连后复用已缓存的媒体，最后一个查看者离开时取消下载。
+- 管理员重置身份密钥后，所有设备会话失效。请在选定设备上重新登录，并与好友重新核对安全号码。旧消息可能无法解密。
+- 文本外观锁定后，在个人信息 → 消息隐私中手动解锁。个人信息页底部直接读取应用版本。
+- Lite 使用单个 Tor 服务端，保留语音消息，无朋友圈、时间线、跨服和音视频通话。
+
+This release incorporates the shared PaperPhoneLite 3.2.0 frontend (`9779241`). Upgrade the server and all group members’ clients to 3.2.0 together.
+
+- The client encrypts group images, videos, voice notes and documents before upload, up to 64 MiB each. This protection excludes private attachments, avatars and older files.
+- Group senders publish keys on demand. Reconnecting reuses cached media. Downloads stop when the last viewer leaves.
+- An administrator’s identity reset revokes all device sessions. Sign in again on the chosen device and verify safety numbers with contacts. Older messages may become unreadable.
+- Unlock text appearance manually in Profile → Message Privacy. The Profile footer reads the app version directly.
+- Lite uses one Tor server and supports voice notes. It excludes social feeds, timelines, federation and calls.
+
 ## 3.1.8 — 2026-11-26
 
 本版同步 PaperPhoneLite 共享前端 3.1.8（`db9fb80`）。

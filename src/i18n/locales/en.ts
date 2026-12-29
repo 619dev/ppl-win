@@ -1,4 +1,10 @@
 export const en: Record<string, string> = {
+  'chat.group_attachment_limit': "Each encrypted attachment can be up to 64 MiB.",
+  'chat.open_encrypted_attachment': "Open encrypted attachment",
+  'profile.presentation_reminder_opt_out': "Don’t remind me again",
+  'profile.presentation_reminder_close': "Dismiss reminder",
+  'profile.presentation_unlock_reminder': "Text appearance is locked. Enter your text appearance password here to unlock it.",
+  'auth.repair_device': "Sign in on the device that completed the reset. If lost, ask the administrator for another reset.",
   'app.name': 'PaperPhoneLite',
   'auth.login': 'Log In',
   'auth.register': 'Sign Up',
@@ -217,7 +223,7 @@ export const en: Record<string, string> = {
   // Chat encryption
   'chat.settings': 'Chat Settings',
   'chat.e2e_enabled': 'End-to-End Encryption Enabled',
-  'chat.e2e_desc': 'Private messages use X25519, XSalsa20-Poly1305 and Ed25519 signatures. Signed sends do not enable ML-KEM. Verify contact identities.',
+  'chat.e2e_desc': "Private messages use X25519 key agreement and Ed25519 signatures. Compare safety numbers through a trusted channel.",
   'chat.decrypt_failed': 'Unable to decrypt this message',
 
   // Password
